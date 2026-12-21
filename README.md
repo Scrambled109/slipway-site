@@ -92,7 +92,7 @@ else can claim it in the gap.
 
 - the MX records pointing at Zoho
 - the TXT starting `v=spf1`
-- the TXT on the `zoho._domainkey` host (DKIM)
+- the TXT on the `zmail._domainkey` host (DKIM)
 - the TXT on `_dmarc`
 - any `zoho-verification` TXT
 
